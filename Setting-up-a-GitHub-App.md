@@ -1,5 +1,3 @@
-# Setting up a GitHub App
-
 Triagit works as a custom GitHub app. Follow the [official GitHub guide](https://developer.github.com/apps/building-github-apps/creating-a-github-app/) to create a GitHub app, and use the following configuration.
 
 * `User authorization callback URL`: Enter the URL as `https://<your-triagit-deployment-url>/auth/github/callback`. If you have not deployed triagit yet, don't worry, just enter some URL here. You can come back and edit this after you have deployed triagit
