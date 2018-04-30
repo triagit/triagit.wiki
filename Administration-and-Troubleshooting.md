@@ -13,3 +13,7 @@ This uses the excellent [ActiveAdmin](https://github.com/activeadmin/activeadmin
 Visit `https://<triagit-url>/admin/jobs`.
 
 This uses the excellent [resque](https://github.com/resque/resque) and [resque-web](https://github.com/resque/resque-web) libraries.
+
+### Health
+
+Visit `https://<triagit-url>/health`. This ensures that application is configured correctly and connection to GitHub/Redis/Postgres is intact.
