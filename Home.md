@@ -1,5 +1,3 @@
-# triagit wiki
-
 > triage it, git!
 
 `triagit` is a github app that helps triage git repositories and automate common git workflows.
