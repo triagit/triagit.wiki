@@ -1,0 +1,7 @@
+1. [[Setup a GitHub App]] and install it in your repos
+2. [![Deploy to Heroku](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy)
+  * It will prompt for certain values. Use values from the GitHub app you created
+3. Add a [triagit.yaml](https://github.com/triagit/test-repo/blob/master/.github/triagit.yaml) file to your repo
+4. Install the GitHub app to your repo
+5. Visit <triagit-url> and login to sync and enable all repos
+
