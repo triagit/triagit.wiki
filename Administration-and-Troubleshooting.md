@@ -8,11 +8,17 @@ Visit `https://<triagit-url>/admin`.
 
 This uses the excellent [ActiveAdmin](https://github.com/activeadmin/activeadmin) library.
 
+![Repos](https://github.com/triagit/triagit/blob/master/docs/screenshots/repos.jpg)
+
+![Events](https://github.com/triagit/triagit/blob/master/docs/screenshots/events.jpg)
+
 ### Redis Jobs
 
 Visit `https://<triagit-url>/admin/jobs`.
 
 This uses the excellent [resque](https://github.com/resque/resque) and [resque-web](https://github.com/resque/resque-web) libraries.
+
+![Jobs](https://github.com/triagit/triagit/blob/master/docs/screenshots/jobs.jpg)
 
 ### Health
 
