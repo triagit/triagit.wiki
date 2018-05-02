@@ -15,3 +15,5 @@ Triagit works as a custom GitHub app. Follow the [official GitHub guide](https:/
   * Easy/Recommended: Check all
 
 Rest of the options are up to you. You can make this as a private app or a public app, based on what you are planning to do.
+
+Proceed to: [[Deploying Triagit]]
